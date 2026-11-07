@@ -36,7 +36,11 @@ header > div {
     height: 150px;
     border-radius: 150px;    
 }
+#logo {
+    position: relative;
+    /* top: ; */
+}
 
 footer{
-    
+    text-align: center;
 }
