@@ -2,13 +2,20 @@
 
 body {
     background-color: greenyellow;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;}
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    position: relative;
+    height: 97vh;
+}
 main {
     border: 2px solid black;
     width: 65%;
     background-color: #fff;
-    margin: auto;
     padding: 0px 22px 22px 22px;
+
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
 }
 h1 {
     text-align: center;
